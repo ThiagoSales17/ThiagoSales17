@@ -18,6 +18,7 @@ In 2025, I decided to turn that passion into my career. Since then, I've been st
 #### Backend & Infrastructure
 ![NodeJS](https://img.shields.io/badge/Runtime-Node.js-%236DA55F?style=flat&logo=node.js&logoColor=white)
 ![Docker](https://img.shields.io/badge/Infra-Docker-%230db7ed?style=flat&logo=docker&logoColor=white)
+![DockerCompose](https://img.shields.io/badge/Infra-Docker%20Compose-%230db7ed?style=flat&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/System-Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
 #### Databases
@@ -28,5 +29,7 @@ In 2025, I decided to turn that passion into my career. Since then, I've been st
 #### Tools & Organization
 ![Git](https://img.shields.io/badge/Tool-Git-%23F05033?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/Tool-GitHub-%23121011?style=flat&logo=github&logoColor=white)
+![Neovim](https://img.shields.io/badge/Tool-Neovim-%2357A143?style=flat&logo=neovim&logoColor=white)
+![VSCode](https://img.shields.io/badge/Tool-VS%20Code-%23007ACC?style=flat&logo=visual-studio-code&logoColor=white)
 ![Notion](https://img.shields.io/badge/Tool-Notion-%23000000?style=flat&logo=notion&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Tool-Obsidian-%23483699?style=flat&logo=obsidian&logoColor=white)
