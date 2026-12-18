@@ -11,6 +11,10 @@ In 2025, I decided to turn that passion into my career. Since then, I've been st
 #### Frontend & Languages
 ![JavaScript](https://img.shields.io/badge/Code-JavaScript-yellow?style=flat&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/Code-TypeScript-blue?style=flat&logo=typescript&logoColor=white)
+![C](https://img.shields.io/badge/Code-C-A8B9CC?style=flat&logo=c&logoColor=white)
+![CSharp](https://img.shields.io/badge/Code-C%23-512BD4?style=flat&logo=csharp&logoColor=white)
+![Rust](https://img.shields.io/badge/Code-Rust-000000?style=flat&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Code-Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![React](https://img.shields.io/badge/Library-React-%2320232a?style=flat&logo=react&logoColor=%2361DAFB)
 ![HTML5](https://img.shields.io/badge/Code-HTML5-%23E34F26?style=flat&logo=html5&logoColor=white)
 ![Python](https://img.shields.io/badge/Code-Python-%2314354C?style=flat&logo=python&logoColor=white)
@@ -22,6 +26,7 @@ In 2025, I decided to turn that passion into my career. Since then, I've been st
 ![Linux](https://img.shields.io/badge/System-Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
 #### Databases
+![SQL](https://img.shields.io/badge/Database-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/Database-Postgres-%23316192?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/Database-MongoDB-%234ea94b?style=flat&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Database-Redis-%23DD0031?style=flat&logo=redis&logoColor=white)
